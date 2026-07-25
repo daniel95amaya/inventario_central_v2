@@ -46,8 +46,54 @@ section[data-testid="stSidebar"]{
 section[data-testid="stSidebar"] * {
     color: #fdfaf3 !important;
 }
-section[data-testid="stSidebar"] .stTextInput input,
-section[data-testid="stSidebar"] .stFileUploader div {
+section[data-testid="stSidebar"] .stTextInput input {
+    color: #1b4332 !important;
+}
+
+/* Zona de arrastrar/soltar del file_uploader: fondo blanco, texto oscuro legible */
+section[data-testid="stSidebar"] [data-testid="stFileUploaderDropzone"]{
+    background-color: #ffffff !important;
+    border: 1.5px dashed #74c69d !important;
+    border-radius: 12px !important;
+}
+section[data-testid="stSidebar"] [data-testid="stFileUploaderDropzone"] *{
+    color: #1b4332 !important;
+}
+section[data-testid="stSidebar"] [data-testid="stFileUploaderDropzoneInstructions"] small,
+section[data-testid="stSidebar"] [data-testid="stFileUploaderDropzoneInstructions"] span{
+    color: #4a6b57 !important;
+}
+section[data-testid="stSidebar"] [data-testid="stFileUploaderDropzone"] button{
+    background-color: #2d6a4f !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 8px !important;
+}
+section[data-testid="stSidebar"] [data-testid="stFileUploaderDropzone"] button:hover{
+    background-color: #1b4332 !important;
+}
+/* Botones generales de la barra lateral (ej. "Borrar conversación") */
+section[data-testid="stSidebar"] .stButton button{
+    background-color: #2d6a4f !important;
+    color: #ffffff !important;
+    border: 1px solid #74c69d !important;
+    border-radius: 8px !important;
+    font-weight: 600;
+}
+section[data-testid="stSidebar"] .stButton button:hover{
+    background-color: #1b4332 !important;
+    border-color: #fdfaf3 !important;
+}
+section[data-testid="stSidebar"] .stButton button p{
+    color: #ffffff !important;
+}
+
+/* Chip del archivo ya cargado (nombre + tamaño) */
+section[data-testid="stSidebar"] [data-testid="stFileUploaderFile"]{
+    background-color: #ffffff !important;
+    border-radius: 8px !important;
+}
+section[data-testid="stSidebar"] [data-testid="stFileUploaderFile"] *{
     color: #1b4332 !important;
 }
 
